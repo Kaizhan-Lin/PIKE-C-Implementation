@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "bench.h": "c",
+        "ec.h": "c",
+        "numbers": "c",
+        "intbig.h": "c",
+        "torsion_constants.h": "c",
+        "random": "c",
+        "stdint.h": "c"
+    }
+}
